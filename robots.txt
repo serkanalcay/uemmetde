@@ -1,4 +1,33 @@
 User-agent: *
 Allow: /
 
+# OpenAI / ChatGPT Search & Browsing Bots
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+# Perplexity, Claude, Google Gemini & Bing AI Bots
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 Sitemap: https://uemmet-bestattungen.de/sitemap.xml

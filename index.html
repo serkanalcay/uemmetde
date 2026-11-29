@@ -20,6 +20,8 @@
   <link rel="alternate" hreflang="tr" href="https://uemmet-bestattungen.de/?lang=tr"/>
   <link rel="alternate" hreflang="de" href="https://uemmet-bestattungen.de/?lang=de"/>
   <link rel="alternate" hreflang="x-default" href="https://uemmet-bestattungen.de/"/>
+  <link rel="alternate" type="text/plain" title="LLM Summary &amp; Knowledge Base" href="https://uemmet-bestattungen.de/llms.txt"/>
+  <link rel="alternate" type="text/plain" title="LLM Full FAQ Knowledge Base" href="https://uemmet-bestattungen.de/llms-full.txt"/>
 
   <!-- Open Graph / Social / WhatsApp Preview Meta Tags -->
   <meta property="og:type" content="website"/>
@@ -356,6 +358,7 @@
         navAbout: "Hakkımızda",
         navServices: "Hizmetlerimiz",
         navGuide: "Vefat Anında Ne Yapmalı",
+        navFaq: "S.S.S.",
         navContact: "İletişim",
         emergencyHeader: "7/24<br>DE / TR&nbsp;",
         mobileMenuTitle: "Menü & Dil Seçimi",
@@ -450,6 +453,7 @@
         ritualItem4: "Memlekete Uluslararası Hava Yolu Nakli",
         ritualItem5: "İslami Usullere Uygun Yerel Defin",
         footerColLegal: "Hukuki & Rehber",
+        legalItemFaq: "Sıkça Sorulan Sorular (SSS)",
         legalItem1: "Vefat Anında İlk Adımlar (Rehber)",
         legalItem2: "Hakkımızda",
         legalItem4: "Impressum",
@@ -463,6 +467,7 @@
         navAbout: "Über uns",
         navServices: "Leistungen",
         navGuide: "Was tun im Trauerfall",
+        navFaq: "FAQ / SSS",
         navContact: "Kontakt",
         emergencyHeader: "24/7<br>DE / TR&nbsp;",
         mobileMenuTitle: "Menü & Sprachauswahl",
@@ -557,6 +562,7 @@
         ritualItem4: "Internationale Überführung in die Heimat",
         ritualItem5: "Beisetzung auf islamischen Grabfeldern",
         footerColLegal: "Rechtliches & Orientierung",
+        legalItemFaq: "Häufig gestellte Fragen (FAQ)",
         legalItem1: "Vefat Anında İlk Adımlar (Leitfaden)",
         legalItem2: "Über das Bestattungshaus",
         legalItem4: "Impressum",
@@ -672,6 +678,9 @@
         <a class="px-space-sm py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-subtle rounded transition-colors whitespace-nowrap" href="#vefat-aninda" data-i18n="navGuide">
           Vefat Anında Ne Yapmalı
         </a>
+        <a class="px-space-sm py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-subtle rounded transition-colors whitespace-nowrap" href="sss.html" data-i18n="navFaq">
+          S.S.S.
+        </a>
         <a class="px-space-sm py-space-xs font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-subtle rounded transition-colors whitespace-nowrap" href="#iletisim" data-i18n="navContact">
           İletişim
         </a>
@@ -741,6 +750,10 @@
         </a>
         <a class="px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-subtle font-medium text-sm flex items-center justify-between" href="#vefat-aninda" onclick="toggleMobileNav()">
           <span data-i18n="navGuide">Vefat Anında Ne Yapmalı</span>
+          <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+        </a>
+        <a class="px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-subtle font-medium text-sm flex items-center justify-between" href="sss.html">
+          <span data-i18n="navFaq">S.S.S.</span>
           <span class="material-symbols-outlined text-[18px]">chevron_right</span>
         </a>
         <a class="px-3 py-2.5 rounded-lg text-on-surface-variant hover:bg-surface-subtle font-medium text-sm flex items-center justify-between" href="#iletisim" onclick="toggleMobileNav()">
@@ -1432,6 +1445,11 @@
             Hukuki &amp; Rehber
           </h3>
           <ul class="space-y-1 text-xs sm:text-body-sm text-on-surface-variant">
+            <li>
+              <a class="hover:text-primary transition-colors block py-0.5 font-semibold text-primary" href="sss.html" data-i18n="legalItemFaq">
+                Sıkça Sorulan Sorular (SSS)
+              </a>
+            </li>
             <li>
               <a class="hover:text-primary transition-colors block py-0.5" href="#vefat-aninda" data-i18n="legalItem1">
                 Vefat Anında İlk Adımlar (Rehber)
