@@ -13,6 +13,13 @@
   <meta name="geo.region" content="DE-BW"/>
   <meta name="geo.placename" content="Stuttgart, Wurmlingen, Tuttlingen, Baden-Württemberg, Almanya"/>
 
+  <!-- Site Favicon & Browser Tab Icons -->
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=3"/>
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png?v=3"/>
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon.png?v=3"/>
+  <link rel="shortcut icon" href="favicon.ico?v=3"/>
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=3"/>
+
   <!-- Canonical & Multilingual Hreflang SEO Links -->
   <link rel="canonical" href="https://uemmet-bestattungen.de/sss.html"/>
   <link rel="alternate" hreflang="tr" href="https://uemmet-bestattungen.de/sss.html?lang=tr"/>
@@ -216,13 +223,23 @@
 
   <style>
     @layer base {
-      html, body { margin: 0; padding: 0; }
+      html, body {
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+        max-width: 100%;
+        -webkit-text-size-adjust: 100%;
+      }
       main > :first-child { margin-top: 0 !important; }
       main > :last-child { margin-bottom: 0 !important; }
     }
     button, a, summary { -webkit-tap-highlight-color: transparent; }
     details > summary { list-style: none; }
     details > summary::-webkit-details-marker { display: none; }
+    .faq-card div { overflow-wrap: anywhere; word-break: break-word; }
+    .mobile-safe-bottom {
+      padding-bottom: calc(0.5rem + env(safe-area-inset-bottom, 0px));
+    }
   </style>
 
   <!-- Tailwind CSS CDN with exact design palette tokens -->
@@ -1164,7 +1181,7 @@
   </footer>
 
   <!-- Fixed Bottom Mobile Emergency Bar -->
-  <div class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-canvas-base/95 backdrop-blur-md border-t border-border-quiet/60 px-3 py-2 flex items-center gap-2 shadow-2xl">
+  <div class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-canvas-base/95 backdrop-blur-md border-t border-border-quiet/60 px-3 pt-2 mobile-safe-bottom flex items-center gap-2 shadow-2xl">
     <a href="tel:+4915235835665" class="flex-1 flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-lg bg-urgent-support text-on-error font-semibold text-xs shadow-md active:scale-95 transition-transform">
       <span class="material-symbols-outlined text-[18px]">call</span>
       <span data-i18n="mobileBarCall">7/24 Acil Çağrı</span>
